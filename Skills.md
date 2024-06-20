@@ -1,2 +1,3 @@
 # Skills 
-![c](https://github.com/Kaisarbhat/portfolio/assets/101869556/d36a87de-a49f-437f-973a-6f38d4fa7733)
+![c](https://github.com/Kaisarbhat/portfolio/assets/101869556/66a7867b-9462-4410-b915-fd4a0edd174f)
+
